@@ -3,3 +3,4 @@ rembg
 pillow
 moviepy
 python-dotenv
+onnxruntime
